@@ -1,0 +1,6 @@
+{
+  "name": "Kity Creation",
+  "description": "Original hand-painted portraits, emotional drawings, and personalized gift artworks by Kity Creation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
